@@ -1,5 +1,8 @@
 # Nudge Buddy
 
+<!-- reference image -->
+
+![Nudge Buddy Screenshot](public/screenshot_home.png)
 **Your friendly reminder companion that reminds you when it matters.**
 
 Never miss important moments again. Nudge Buddy is a smart Telegram bot that turns your casual messages into actionable reminders - just chat naturally, and let your buddy handle the rest.
