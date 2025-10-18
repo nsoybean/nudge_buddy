@@ -1,0 +1,355 @@
+{
+  "product": {
+    "name": "Nudge Buddy",
+    "type": "Telegram Reminder Bot",
+    "version": "1.0.0",
+    "status": "pre-launch",
+    "launch_date": "Early 2025",
+    "platform": "Telegram",
+    "pricing": "Free (with potential premium features)"
+  },
+
+  "branding": {
+    "taglines": {
+      "primary": "Your friendly reminder companion",
+      "alternatives": [
+        "A gentle nudge when you need it",
+        "Never forget, always remember",
+        "Your memory's best friend",
+        "Reminders made friendly"
+      ]
+    },
+
+    "logo": {
+      "emoji": "🌱",
+      "description": "Seedling/sprout representing growth and fresh starts"
+    },
+
+    "color_palette": {
+      "name": "Fresh & Friendly",
+      "colors": {
+        "primary_green": "#10b981",
+        "dark_green": "#059669",
+        "light_green": "#d1fae5",
+        "accent_green": "#34d399",
+        "text_dark": "#1f2937",
+        "text_light": "#6b7280",
+        "grey_50": "#f9fafb",
+        "white": "#ffffff"
+      },
+      "usage": {
+        "primary_green": "Main buttons, CTAs, brand elements",
+        "dark_green": "Hover states, headers, footers",
+        "light_green": "Backgrounds, highlights, success messages",
+        "accent_green": "Secondary CTAs, accents",
+        "text_dark": "Primary text, headings",
+        "text_light": "Secondary text, descriptions"
+      }
+    },
+
+    "brand_voice": {
+      "personality": "Friendly, helpful, never pushy",
+      "tone": "Warm, encouraging, casual but not too informal",
+      "language": "Simple, clear, conversational",
+      "avoid": [
+        "Corporate jargon",
+        "Overcomplicated explanations",
+        "Being bossy or demanding"
+      ],
+      "example_phrases": {
+        "use": [
+          "Got it! I'll remind you...",
+          "No problem, I've got your back",
+          "Gentle nudge incoming!"
+        ],
+        "avoid": [
+          "Reminder successfully configured",
+          "Task has been added to queue"
+        ]
+      }
+    }
+  },
+
+  "descriptions": {
+    "short": "Nudge Buddy is your friendly Telegram bot that remembers everything so you don't have to. Set reminders in seconds using natural language.",
+
+    "medium": "Never miss important tasks, meetings, or moments again. Nudge Buddy sends you friendly reminders exactly when you need them, right inside Telegram.",
+
+    "long": "Nudge Buddy is your personal reminder assistant that lives right inside Telegram. Think of it as a friendly companion who gently nudges you when it's time to remember something important.\n\nWe built Nudge Buddy because remembering everything in our busy lives is impossible. Whether it's taking your vitamins, calling your mom, or making that important meeting, Nudge Buddy has your back.\n\nJust chat naturally with Nudge Buddy like you would with a friend. Say things like 'remind me to buy groceries in 2 hours' or 'team meeting tomorrow at 3pm' and consider it done. When the time comes, you'll get a friendly notification right in Telegram.",
+
+    "elevator_pitch": "Nudge Buddy is a Telegram bot that helps you never forget anything important. Instead of juggling multiple reminder apps, you just chat with Nudge Buddy like you would a friend. Say 'remind me to call mom in 2 hours' and you're done. It's perfect for busy people who need a gentle nudge to stay on top of life. And it's completely free."
+  },
+
+  "features": {
+    "core": [
+      {
+        "name": "Natural Language Processing",
+        "icon": "⚡",
+        "description": "Just talk naturally. 'Remind me to call mom in 2 hours' or 'meeting tomorrow at 3pm' - it just works.",
+        "technical_description": "Parse natural language inputs including relative time (in X hours/days), absolute time (at HH:MM), and casual phrases (tomorrow morning, next Friday)"
+      },
+      {
+        "name": "Recurring Reminders",
+        "icon": "🔄",
+        "description": "Set it once, forget it forever. Daily vitamins, weekly meetings, monthly bills - automated perfectly.",
+        "technical_description": "Support for daily, weekly, monthly, and custom interval recurring reminders with flexible scheduling"
+      },
+      {
+        "name": "Group Reminders",
+        "icon": "👥",
+        "description": "Add to group chats to remind your team, family, or friends. Perfect for shared responsibilities.",
+        "technical_description": "Bot can be added to Telegram group chats and send reminders to entire groups or specific members"
+      },
+      {
+        "name": "Smart Scheduling",
+        "icon": "🎯",
+        "description": "Understands 'tomorrow morning', 'next Friday', 'in 3 days' - schedule reminders your way.",
+        "technical_description": "Advanced time parsing supporting relative dates, named times (morning/afternoon/evening), and contextual scheduling"
+      },
+      {
+        "name": "Easy Management",
+        "icon": "📋",
+        "description": "List all reminders, cancel or edit them with simple commands. Full control at your fingertips.",
+        "technical_description": "Commands: /list (view all), /cancel [id] (delete), /remind (create), /help (guidance)"
+      },
+      {
+        "name": "Reliable Notifications",
+        "icon": "🔔",
+        "description": "Reliable notifications exactly when you need them. Snooze with one tap if you need more time.",
+        "technical_description": "99.9% on-time delivery with snooze functionality and reschedule options"
+      }
+    ],
+
+    "planned": [
+      {
+        "name": "Location-Based Reminders",
+        "description": "Get reminded when you arrive at specific locations",
+        "status": "planned"
+      },
+      {
+        "name": "Smart Suggestions",
+        "description": "AI analyzes patterns and suggests optimal reminder times",
+        "status": "planned"
+      },
+      {
+        "name": "Calendar Integration",
+        "description": "Sync with Google Calendar and other calendar apps",
+        "status": "planned"
+      },
+      {
+        "name": "Habit Tracking",
+        "description": "Track streaks and completion rates for recurring reminders",
+        "status": "planned"
+      },
+      {
+        "name": "Reminder Templates",
+        "description": "Pre-made reminder sets for common routines",
+        "status": "planned"
+      },
+      {
+        "name": "Voice Reminders",
+        "description": "Set reminders using voice notes",
+        "status": "planned"
+      }
+    ]
+  },
+
+  "target_audience": [
+    {
+      "segment": "Busy Professionals",
+      "description": "People juggling multiple tasks, meetings, and deadlines",
+      "pain_points": [
+        "Too many things to remember",
+        "Switching between multiple apps",
+        "Missing important meetings"
+      ]
+    },
+    {
+      "segment": "Students",
+      "description": "Tracking assignments, exams, and study schedules",
+      "pain_points": [
+        "Forgotten assignments",
+        "Poor time management",
+        "Overwhelming workload"
+      ]
+    },
+    {
+      "segment": "Habit Builders",
+      "description": "People trying to build better daily habits",
+      "pain_points": [
+        "Forgetting daily routines",
+        "Lack of consistency",
+        "Need for gentle accountability"
+      ]
+    },
+    {
+      "segment": "Teams & Families",
+      "description": "Groups coordinating shared responsibilities",
+      "pain_points": [
+        "Miscommunication",
+        "Forgotten shared tasks",
+        "Need for group coordination"
+      ]
+    }
+  ],
+
+  "value_propositions": [
+    {
+      "headline": "No more forgotten tasks",
+      "description": "We remember so you don't have to"
+    },
+    {
+      "headline": "Stupidly simple",
+      "description": "Just talk naturally, no complex setup"
+    },
+    {
+      "headline": "Actually friendly",
+      "description": "Like having a helpful buddy, not a nagging alarm"
+    },
+    {
+      "headline": "Works where you already are",
+      "description": "Right inside Telegram, no extra apps"
+    },
+    {
+      "headline": "Free forever",
+      "description": "Core features always free, no catches"
+    }
+  ],
+  "bot_commands": [
+    {
+      "command": "/start",
+      "description": "Start the bot and see welcome message"
+    },
+    {
+      "command": "/remind [message] | [time]",
+      "description": "Create a new reminder",
+      "examples": [
+        "/remind Buy groceries | in 2 hours",
+        "/remind Team meeting | tomorrow at 3pm",
+        "/remind Take vitamins | daily at 8am"
+      ]
+    },
+    {
+      "command": "/list",
+      "description": "View all active reminders"
+    },
+    {
+      "command": "/cancel [id]",
+      "description": "Cancel a specific reminder by ID"
+    },
+    {
+      "command": "/help",
+      "description": "Show help and usage instructions"
+    }
+  ],
+
+  "bot_messages": {
+    "welcome": "👋 Hey there! I'm Nudge Buddy, your friendly reminder companion.\n\nI'm here to help you remember everything that matters - from daily tasks to important moments.\n\n**Try saying something like:**\n• \"Remind me to call mom in 2 hours\"\n• \"Team meeting tomorrow at 3pm\"\n• \"Take vitamins every morning at 8am\"\n\nI understand natural language, so just chat with me like you would a friend!\n\nReady to get started? Try /remind to create your first reminder, or /help to see what I can do. 🌱",
+
+    "reminder_created": "✅ Got it! I'll remind you:\n\n**{message}**\n⏰ {time}\n🆔 ID: {id}",
+
+    "reminder_notification": "🔔 **Gentle nudge!**\n\n{message}",
+
+    "no_reminders": "📭 You have no active reminders.\n\nCreate one with /remind [message] | [time]",
+
+    "reminder_cancelled": "✅ Reminder #{id} cancelled successfully.",
+
+    "error_time_format": "❌ Hmm, I didn't quite understand that time format.\n\nTry: \"in X minutes/hours/days\" or \"at HH:MM\"",
+
+    "error_format": "❌ Please use the format: /remind [message] | [time]\n\n**Example:** /remind Buy milk | in 2 hours"
+  },
+
+  "marketing": {
+    "website_url": "https://nudgebuddy.app",
+    "telegram_handle": "@NudgeBuddyBot",
+    "social_media": {
+      "twitter": "@nudgebuddy",
+      "instagram": "@nudgebuddy"
+    },
+
+    "seo_keywords": [
+      "telegram reminder bot",
+      "reminder app",
+      "task reminder",
+      "productivity bot",
+      "telegram productivity",
+      "habit tracker",
+      "personal assistant bot",
+      "free reminder app",
+      "nudge buddy",
+      "smart reminders"
+    ],
+
+    "category_tags": [
+      "Reminder Bot",
+      "Productivity",
+      "Telegram Bot",
+      "Task Management",
+      "Time Management",
+      "Personal Assistant",
+      "Habit Tracker",
+      "Smart Notifications",
+      "Organization Tool"
+    ]
+  },
+
+  "technical_stack": {
+    "backend": {
+      "runtime": "Node.js",
+      "bot_library": "node-telegram-bot-api",
+      "scheduler": "node-schedule",
+      "database": "SQLite / MongoDB"
+    },
+    "features": {
+      "natural_language": "Custom parser with regex patterns",
+      "persistence": "Database storage for reminders",
+      "scheduling": "Job scheduler for timed notifications",
+      "timezone": "User timezone detection and conversion"
+    }
+  },
+
+  "metrics": {
+    "target": {
+      "waitlist": 5000,
+      "beta_users": 1000,
+      "daily_active_users": 10000,
+      "reminders_sent_daily": 50000
+    },
+    "current": {
+      "waitlist": 2847,
+      "reminders_sent": "10k+",
+      "on_time_delivery": "99.9%"
+    }
+  },
+
+  "faq": [
+    {
+      "question": "How does Nudge Buddy work?",
+      "answer": "Simply chat with Nudge Buddy on Telegram using natural language. Say things like 'remind me to call John in 2 hours' or 'meeting tomorrow at 3pm' and it automatically creates reminders. When the time comes, you'll get a notification right in Telegram."
+    },
+    {
+      "question": "Is it free to use?",
+      "answer": "Yes! Nudge Buddy is completely free during our beta phase. We'll notify waitlist members first when we launch. Future premium features may be added, but core functionality will always remain free."
+    },
+    {
+      "question": "Can I set recurring reminders?",
+      "answer": "Absolutely! You can create daily, weekly, or custom recurring reminders. Just say 'remind me to exercise every Monday and Thursday' or 'take vitamins daily at 8am' and Nudge Buddy handles the rest."
+    },
+    {
+      "question": "Is my data secure?",
+      "answer": "Yes! Your reminders are encrypted and stored securely. We use Telegram's end-to-end encryption for all messages. We never share your data with third parties, and you can delete all your reminders at any time."
+    },
+    {
+      "question": "Can I share reminders with others?",
+      "answer": "Yes! You can add Nudge Buddy to group chats and set reminders for your entire team. Perfect for family plans, work projects, or study groups. Everyone in the group gets notified at the right time."
+    },
+    {
+      "question": "What if I need to cancel or reschedule?",
+      "answer": "Easy! Use the /list command to see all your reminders with their IDs, then /cancel [id] to delete one. You can also snooze reminders when they arrive or reschedule them by creating a new one and canceling the old."
+    },
+    {
+      "question": "When will Nudge Buddy launch?",
+      "answer": "We're planning to launch in early 2025! Join the waitlist to be among the first to get access. Waitlist members will receive early beta access and exclusive lifetime perks."
+    }
+  ]
+}
